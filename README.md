@@ -3,6 +3,8 @@
 OSINT | OPSEC | CTF Writeups | Learning :3 
 
 
+I accidentally pressed the F12 key as a kid now I fw Forensics,Stego abd OSINT @H3ap (=^ェ^=)
+
 
 
 
